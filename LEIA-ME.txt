@@ -1,0 +1,6 @@
+1. Crie uma planilha Google e abra Extensões > Apps Script. Cole AppsScript.gs e execute configurar uma vez. Autorize.
+2. Implantar > Nova implantação > Aplicativo da web > Executar como eu > Quem tem acesso: Qualquer pessoa. Copie a URL /exec.
+3. Cole a URL na primeira linha de script.js. Publique index.html, style.css, script.js, logo.png, ícones e manifest no GitHub Pages (HTTPS). Não publique AppsScript.gs: contém senha e notas privadas.
+4. Abra o site no Safari > Compartilhar > Adicionar à Tela de Início. Login MARABO1.
+5. Planilha: edite linhas mantendo IDs únicos, capítulo ID válido e SIM/NÃO. Reabra o app após editar a planilha. Se houver conflito, exporte backup antes de recarregar.
+A senha é simples e lembrar acesso armazena a senha no navegador. Não use para dados sensíveis. A conexão requer internet. Não há sincronização em segundo plano.
